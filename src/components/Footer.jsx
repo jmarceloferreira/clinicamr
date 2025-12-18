@@ -45,8 +45,8 @@ function Footer() {
 						</span>
 						<span>
 							<strong>Telemóvel:</strong>{" "}
-							<a href="tel:+351960009645" style={{ color: "#e7e7e7", textDecoration: "none" }} onMouseEnter={(e) => (e.currentTarget.style.color = "#bfa14a")} onMouseLeave={(e) => (e.currentTarget.style.color = "#e7e7e7")}>
-								960 009 645
+							<a href="tel:+351960009675" style={{ color: "#e7e7e7", textDecoration: "none" }} onMouseEnter={(e) => (e.currentTarget.style.color = "#bfa14a")} onMouseLeave={(e) => (e.currentTarget.style.color = "#e7e7e7")}>
+								960 009 675
 							</a>
 						</span>
 					</p>
